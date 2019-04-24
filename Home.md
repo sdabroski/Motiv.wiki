@@ -4,6 +4,6 @@ Welcome to the Motiv wiki!
 
 [mvp-list](https://github.com/sdabroski/Motiv/wiki/MVP-list)
 
-[sample-state] (https://github.com/sdabroski/Motiv/wiki/sample-state)
+[sample-state](https://github.com/sdabroski/Motiv/wiki/sample-state)
 
 
