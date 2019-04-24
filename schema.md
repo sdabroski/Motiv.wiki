@@ -49,20 +49,12 @@ Schema
 | user_id      | integer   | not null, indexed, foreign_key |
 | follower_id  | integer   | not null, indexed, foreign_key |
 
-## Workout photos
+## Photos
 
-| workout photos |         |                                |
-|----------------|---------|--------------------------------|
-| id             | integer | not null, primary key          |
-| workout_id     | integer | not null, indexed, foreign_key |
-| url            | string  | not null                       |
-
-
-## Profile photos
-
-| profile photos |         |                                |
-|----------------|---------|--------------------------------|
-| id             | integer | not null, primary key          |
-| user_id        | integer | not null, indexed, foreign_key |
-| url            | string  | not null                       |
-
+| photos     |         |                                |
+|------------|---------|--------------------------------|
+| id         | integer | not null, primary key          |
+| type       | string  | not null                       |
+| workout_id | integer | not null, indexed, foreign_key |
+| user_id    | integer | not null, indexed, foreign_key |
+| url        | string  | not null                       |
