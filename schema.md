@@ -31,7 +31,7 @@ Schema
 | name            | string    | not null              |
 | description     | text      |                       |
 
-##Waypoints
+## Waypoints
 
 | Waypoints    | Data Type | Details                        |
 |--------------|-----------|--------------------------------|
@@ -41,7 +41,7 @@ Schema
 | longitude    | string    | not null                       |
 | when_created | datetime  | not null                       |
 
-##User-follows
+## User-follows
 
 | User Follows | Data Type | Details                        |
 |--------------|-----------|--------------------------------|
@@ -49,7 +49,7 @@ Schema
 | user_id      | integer   | not null, indexed, foreign_key |
 | follower_id  | integer   | not null, indexed, foreign_key |
 
-##Workout photos
+## Workout photos
 
 | workout photos |         |                                |
 |----------------|---------|--------------------------------|
@@ -57,7 +57,8 @@ Schema
 | workout_id     | integer | not null, indexed, foreign_key |
 | url            | string  | not null                       |
 
-##Profile photos
+
+## Profile photos
 
 | profile photos |         |                                |
 |----------------|---------|--------------------------------|
