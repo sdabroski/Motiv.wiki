@@ -10,7 +10,7 @@
 ### Backend Routes
 
 **Users**
-* GET /api/users - returns all users (to be used for bonus newsfeed/friends feature)
+* `GET /api/users` - returns all users (to be used for bonus newsfeed/friends feature)
 * GET /api/users/:id - returns single user information
 * POST /api/users - creates new user
 
