@@ -6,7 +6,7 @@ Welcome to the Motiv wiki!
 
 [Sample State](https://github.com/sdabroski/Motiv/wiki/sample-state)
 
-[Frontend Routes and components](https://github.com/sdabroski/Motiv/wiki/frontend-routes-and-components)
+[Routes](https://github.com/sdabroski/Motiv/wiki/routes)
 
 [Backend Routes](https://github.com/sdabroski/Motiv/wiki/backend-routes)
 
