@@ -1,10 +1,3 @@
-open questions:
-    1. How to reference what I'll get from the google api? 
-        Is just an identifying link that can be rendered on the frontend?
-    2. What info to include for "session" key?
-    3. What to include for errors?
-
-
 entities: {
     users: {
         3: {
