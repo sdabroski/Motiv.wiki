@@ -30,7 +30,6 @@ Schema
 | estimated_time  | integer(seconds)  | not null      |
 | name            | string    | not null              |
 | description     | text      |                       |
-| googlemapsid    | string?   | not null              |
 
 ## Activities
 
@@ -46,6 +45,16 @@ Schema
 | start_time      | datetime  | not null              |
 | name            | string    | not null              |
 | description     | text      |                       |
+
+## Waypoints
+
+| Waypoints       | Data Type | Details               |
+|-----------------|-----------|-----------------------|
+| id              | integer   | not null, primary key |
+| route_id        | integer   | not null, foreign key |
+| order           | integer   | not null              |
+| lat             | string    | not null              |
+| long            | string    | not null              |
 
 ## User-follows
 
