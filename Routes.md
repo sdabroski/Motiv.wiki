@@ -17,12 +17,12 @@
 **Routes**
 * GET `/api/routes` - returns routes for current user
 * POST `/api/routes` - create new route
-* DELETE '/api/routes/delete/:id - deletes specified route
+* DELETE '/api/routes/delete/:id` - deletes specified route
 
 **Activities**
 * GET `/api/activities` - returns activities for current user
 * POST `/api/activities` - create new route
-* DELETE '/api/routes/delete/:id - deletes specified activity
+* DELETE '/api/routes/delete/:id` - deletes specified activity
 
 **Waypoints**
 * GET `/api/waypoints` - returns waypoints for current user
