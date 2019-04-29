@@ -27,8 +27,7 @@ Schema
 | type            | string    | not null              |
 | elevation_total | integer   | not null              |
 | distance_total  | float     | not null              |
-| end_time        | datetime  | not null              |
-| start_time      | datetime  | not null              |
+| estimated_time  | integer(seconds)  | not null      |
 | name            | string    | not null              |
 | description     | text      |                       |
 | googlemapsid    | string?   | not null              |
