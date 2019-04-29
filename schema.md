@@ -39,6 +39,7 @@ Schema
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
 | user_id         | integer   | not null, foreign key |
+| route_id        | integer   | not null, foreign key |
 | type            | string    | not null              |
 | elevation_total | integer   | not null              |
 | distance_total  | float     | not null              |
@@ -46,7 +47,6 @@ Schema
 | start_time      | datetime  | not null              |
 | name            | string    | not null              |
 | description     | text      |                       |
-| googlemapsid    | string?   |                       |
 
 ## User-follows
 
