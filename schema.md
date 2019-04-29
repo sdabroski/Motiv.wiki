@@ -17,7 +17,6 @@ Schema
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-
 ## Routes
 
 | Routes          | Data Type | Details               |
@@ -70,6 +69,6 @@ Schema
 |------------|---------|--------------------------------|
 | id         | integer | not null, primary key          |
 | type       | string  | not null                       |
-| workout_id | integer | not null, indexed, foreign_key |
+| activity_id| integer | indexed, foreign_key           |
 | user_id    | integer | not null, indexed, foreign_key |
-| url        | string  | not null                       |
+| img_url    | string  | not null                       |
