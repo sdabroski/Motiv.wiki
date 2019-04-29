@@ -17,9 +17,10 @@ Schema
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-## Workouts
 
-| Workouts        | Data Type | Details               |
+## Routes
+
+| Routes          | Data Type | Details               |
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
 | user_id         | integer   | not null, foreign key |
@@ -30,16 +31,22 @@ Schema
 | start_time      | datetime  | not null              |
 | name            | string    | not null              |
 | description     | text      |                       |
+| googlemapsid    | string?   | not null              |
 
-## Waypoints
+## Activities
 
-| Waypoints    | Data Type | Details                        |
-|--------------|-----------|--------------------------------|
-| id           | integer   | not null, primary key          |
-| workout_id   | integer   | not null, indexed, foreign_key |
-| latitude     | string    | not null                       |
-| longitude    | string    | not null                       |
-| when_created | datetime  | not null                       |
+| Activities        | Data Type | Details               |
+|-----------------|-----------|-----------------------|
+| id              | integer   | not null, primary key |
+| user_id         | integer   | not null, foreign key |
+| type            | string    | not null              |
+| elevation_total | integer   | not null              |
+| distance_total  | float     | not null              |
+| end_time        | datetime  | not null              |
+| start_time      | datetime  | not null              |
+| name            | string    | not null              |
+| description     | text      |                       |
+| googlemapsid    | string?   |                       |
 
 ## User-follows
 
