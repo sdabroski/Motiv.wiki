@@ -18,7 +18,7 @@
 * Workouts display on a scrollable newsfeed with basic workout stats
 * Users can upload photos to a workout
 
-### 6. Workout Stats/Totals (due 05/09/2019
+### 6. Workout Stats/Totals (due 05/09/2019, 2 days)
 * Weekly view of activity with charts that display further information upon mouseover.
 
 ### 7. Production README (due 05/10/2019, 0.5 days)
