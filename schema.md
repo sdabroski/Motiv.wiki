@@ -25,9 +25,9 @@ Schema
 | user_id         | integer   | not null, foreign key |
 | type            | string    | not null              |
 | elevation_total | integer   | not null              |
-| start_time      | datetime  | not null              |
+| distance_total  | float     | not null              |
 | end_time        | datetime  | not null              |
-| total_distance  | float     | not null              |
+| start_time      | datetime  | not null              |
 | name            | string    | not null              |
 | description     | text      |                       |
 
