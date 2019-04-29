@@ -32,7 +32,6 @@ entities: {
             route_id: -1
         }
     }
-
     routes:{
         1: {
             id: 1,
