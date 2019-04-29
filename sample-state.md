@@ -1,11 +1,5 @@
-//open questions:
-    1. How to reference what I'll get from the google api? 
-        Is just an identifying link that can be rendered on the frontend?
-    2. What info to include for "session" key?
-    3. What to include for errors?
-
-
 entities: {
+
     users: {
         3: {
             id: 3,
@@ -21,6 +15,7 @@ entities: {
             user_prof_photos: [12, 13]
         }
     }
+    
     activities: {
         18: {
             id: 18,
@@ -39,6 +34,7 @@ entities: {
             route_id: -1
         }
     }
+    
     routes:{
         1: {
             id: 1,
