@@ -1,7 +1,7 @@
 Schema
 ## `Users`
 
-| **column name**           | **Data Type** | **Details**                   |
+|**column name**           |**Data Type** |**Details** |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | password_digest | string    | not null                  |
