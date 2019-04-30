@@ -66,7 +66,7 @@ Schema
 | `long`            | string    | not null              |
 
 * `route_id` references `routes`
-* index on `[user_id` and `route_id]`
+* index on `[user_id ,route_id]`
 
 ## `user_follows`
 
@@ -78,5 +78,5 @@ Schema
 
 * `user_id` references `users`
 * `follower_id` references `users`
-* index on `[user_id` and `follower_id]`
+* index on `[user_id, follower_id]`
 
