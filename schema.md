@@ -1,7 +1,7 @@
 Schema
 ## `Users`
 
-|**column name**           |**Data Type** |**Details** |
+|**column name**           |**data type** |**details** |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | password_digest | string    | not null                  |
@@ -19,7 +19,7 @@ Schema
 
 ## Routes
 
-| **column name**           | **Data Type** | **Details**   
+|**column name**           |**data type** |**details** |  
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
 | user_id         | integer   | not null, foreign key |
@@ -32,7 +32,7 @@ Schema
 
 ## Activities
 
-| **column name**           | **Data Type** | **Details**   
+|**column name**           |**data type** |**details** |
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
 | user_id         | integer   | not null, foreign key |
@@ -47,7 +47,7 @@ Schema
 
 ## Waypoints
 
-| **column name**           | **Data Type** | **Details**   
+|**column name**           |**data type** |**details** |
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
 | route_id        | integer   | not null, foreign key |
@@ -57,18 +57,8 @@ Schema
 
 ## User-follows
 
-| **column name**           | **Data Type** | **Details**   
+|**column name**           |**data type** |**details** |
 |--------------|-----------|--------------------------------|
 | id           | integer   | not null, primary key          |
 | user_id      | integer   | not null, indexed, foreign_key |
 | follower_id  | integer   | not null, indexed, foreign_key |
-
-## Photos
-
-| **column name**           | **Data Type** | **Details**   
-|------------|---------|--------------------------------|
-| id         | integer | not null, primary key          |
-| type       | string  | not null                       |
-| activity_id| integer | indexed, foreign_key           |
-| user_id    | integer | not null, indexed, foreign_key |
-| img_url    | string  | not null                       |
