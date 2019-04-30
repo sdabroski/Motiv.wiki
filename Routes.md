@@ -23,9 +23,5 @@
 * `GET /api/waypoints` - returns waypoints for current user
 * `POST /api/waypoints` - creates new waypoint for route
 
-**Photos**
-* GET `/api/photos` - returns photos for current user
-* POST `/api/photos` - creates new photo for current user
-
 
 
