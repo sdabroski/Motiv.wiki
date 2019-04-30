@@ -1,3 +1,5 @@
+Motiv, a Strava clone, is allows users to track their workouts, map routes, and share their activities with friends!
+
 ### 1. Hosting on Heroku (due 4/30/2019)
 
 ### 2. New account creation, login, and guest/demo login (due 05/01/2019, 2 days)
