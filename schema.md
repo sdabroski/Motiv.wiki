@@ -1,7 +1,7 @@
 Schema
-## Users
+## `Users`
 
-| Users           | Data Type | Details                   |
+| **column name**           | **Data Type** | **Details**                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | password_digest | string    | not null                  |
@@ -19,7 +19,7 @@ Schema
 
 ## Routes
 
-| Routes          | Data Type | Details               |
+| **column name**           | **Data Type** | **Details**   
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
 | user_id         | integer   | not null, foreign key |
@@ -32,7 +32,7 @@ Schema
 
 ## Activities
 
-| Activities        | Data Type | Details               |
+| **column name**           | **Data Type** | **Details**   
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
 | user_id         | integer   | not null, foreign key |
@@ -47,7 +47,7 @@ Schema
 
 ## Waypoints
 
-| Waypoints       | Data Type | Details               |
+| **column name**           | **Data Type** | **Details**   
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
 | route_id        | integer   | not null, foreign key |
@@ -57,7 +57,7 @@ Schema
 
 ## User-follows
 
-| User Follows | Data Type | Details                        |
+| **column name**           | **Data Type** | **Details**   
 |--------------|-----------|--------------------------------|
 | id           | integer   | not null, primary key          |
 | user_id      | integer   | not null, indexed, foreign_key |
@@ -65,7 +65,7 @@ Schema
 
 ## Photos
 
-| photos     |         |                                |
+| **column name**           | **Data Type** | **Details**   
 |------------|---------|--------------------------------|
 | id         | integer | not null, primary key          |
 | type       | string  | not null                       |
